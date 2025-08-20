@@ -1,0 +1,31 @@
+/* Import Jost font */
+@import url('https://fonts.googleapis.com/css2?family=Jost&display=swap');
+
+/* Apply Jost font to entire table */
+.awesome-table-container, .awesome-table-container * {
+  font-family: 'Jost', sans-serif !important;
+}
+
+/* Header background and text color */
+.awesome-table-header {
+  background-color: #003399 !important;  /* Replace with your desired color */
+  color: white !important;
+  font-weight: bold !important;
+}
+
+/* Alternate row colors */
+.awesome-table-row:nth-child(even) {
+  background-color: #f9f9f9 !important;
+}
+
+.awesome-table-row:nth-child(odd) {
+  background-color: #ffffff !important;
+}
+
+/* Filter input box styles */
+.awesome-table-filter-input {
+  border: 2px solid #003399 !important;  /* Replace with your desired color */
+  border-radius: 5px !important;
+  padding: 5px !important;
+  font-family: 'Jost', sans-serif !important;
+}
