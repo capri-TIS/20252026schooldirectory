@@ -1,0 +1,13 @@
+body {
+  font-family: 'Futura', Arial, sans-serif !important;
+  background-color: #f3f7fa !important;
+}
+.at-table th {
+  background: #155d8b !important;
+  color: #fff !important;
+  font-size: 18px !important;
+}
+.at-table td {
+  color: #155d8b !important;
+  font-size: 16px !important;
+}
